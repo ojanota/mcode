@@ -1,2 +1,8 @@
+# Editor
+.idea
+.vscode
+
+# Composer
 /vendor
 /composer.lock
+
